@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Menu | The Tunnel &amp; Co</title>
+  <meta name="description" content="Explore the food, coffee, beer, cocktails, mocktails, and spirits menu at The Tunnel & Co in Amsterdam." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600;9..144,700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="assets/styles.css" />
+  <script defer src="assets/app.js"></script>
+</head>
+<body data-page="menu">
+  <header class="site-header">
+    <div class="shell header-row">
+      <a class="brand" href="index.html" aria-label="The Tunnel & Co home">
+        <span>The Tunnel</span>
+        <span>&amp; Co</span>
+      </a>
+      <nav class="nav" aria-label="Primary navigation">
+        <a href="index.html" data-nav="home">Home</a>
+        <a href="menu.html" data-nav="menu">Menu</a>
+        <a href="reservations.html" data-nav="reservations">Reservations</a>
+        <a href="visit.html" data-nav="visit">Visit</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="page-hero">
+      <div class="shell page-hero-grid">
+        <div>
+          <p class="eyebrow">Food &amp; drinks</p>
+          <h1>Menu</h1>
+        </div>
+        <p>
+          From tosti lunches and Anatolian bites to beer, spritzes, Turkish coffee,
+          and a generous spirits shelf.
+        </p>
+      </div>
+    </section>
+
+    <section class="section menu-section">
+      <div class="shell menu-layout">
+        <aside class="menu-note" aria-label="Menu note">
+          <p class="eyebrow">Good to know</p>
+          <h2>Designed for grazing.</h2>
+          <p>
+            The menu is easy to scan at the table: quick lunches first, then snacks,
+            Anatolian plates, sweets, coffee, beer, cocktails, and spirits.
+          </p>
+          <a class="button button-secondary" href="reservations.html">Reserve a table</a>
+        </aside>
+        <div class="menu-grid" id="menuGrid" aria-live="polite"></div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="shell footer-row">
+      <p>The Tunnel &amp; Co · Bilderdijkstraat 186H, Amsterdam</p>
+      <a href="mailto:mattipop21@gmail.com">mattipop21@gmail.com</a>
+    </div>
+  </footer>
+</body>
+</html>
