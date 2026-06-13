@@ -1,18 +1,18 @@
 :root {
-  --ink: #211714;
-  --ink-soft: #4c3b34;
-  --paper: #fbf5ea;
-  --paper-deep: #efe2d0;
-  --linen: #fffaf1;
-  --smoke: #1a1614;
-  --wine: #7c1f2f;
-  --wine-dark: #5e1724;
-  --copper: #bf6b35;
-  --moss: #416553;
-  --clay: #d9b084;
-  --line: rgba(63, 43, 33, 0.16);
-  --line-dark: rgba(255, 250, 241, 0.24);
-  --shadow: 0 22px 70px rgba(42, 25, 18, 0.15);
+  --ink: #e8f1f4;
+  --ink-soft: #b3c4cb;
+  --paper: #07131d;
+  --paper-deep: #0c1b24;
+  --linen: #102532;
+  --smoke: #040c13;
+  --wine: #1e4f7a;
+  --wine-dark: #15395a;
+  --copper: #4db08e;
+  --moss: #1f6f5f;
+  --clay: #8fc7bf;
+  --line: rgba(172, 203, 212, 0.14);
+  --line-dark: rgba(232, 241, 244, 0.14);
+  --shadow: 0 22px 70px rgba(0, 0, 0, 0.34);
   --radius: 8px;
   --container: 1160px;
 }
@@ -34,7 +34,7 @@ body {
 }
 
 body::selection {
-  background: rgba(124, 31, 47, 0.2);
+  background: rgba(77, 176, 142, 0.24);
 }
 
 a {
@@ -56,7 +56,7 @@ iframe {
   position: sticky;
   top: 0;
   z-index: 50;
-  background: rgba(251, 245, 234, 0.92);
+  background: rgba(7, 19, 29, 0.9);
   border-bottom: 1px solid var(--line);
   backdrop-filter: blur(16px);
 }
@@ -72,7 +72,7 @@ iframe {
 .brand {
   display: inline-grid;
   gap: 0;
-  color: var(--wine);
+  color: var(--clay);
   font-family: Fraunces, Georgia, serif;
   font-size: 1.08rem;
   font-weight: 700;
@@ -98,8 +98,8 @@ iframe {
 .nav a:hover,
 .nav a:focus-visible,
 .nav a[aria-current="page"] {
-  color: var(--wine);
-  background: rgba(124, 31, 47, 0.09);
+  color: #edf8fb;
+  background: rgba(77, 176, 142, 0.14);
 }
 
 .hero {
@@ -166,6 +166,7 @@ h3 {
 
 .hero h1 {
   max-width: 8ch;
+  color: #edf8fb;
   font-size: clamp(3.8rem, 9.5vw, 7.8rem);
   line-height: 0.82;
 }
@@ -173,7 +174,7 @@ h3 {
 .hero-lede {
   max-width: 620px;
   margin: 26px 0 0;
-  color: rgba(255, 250, 241, 0.9);
+  color: rgba(232, 241, 244, 0.9);
   font-size: clamp(1.05rem, 1.5vw, 1.28rem);
   line-height: 1.7;
 }
@@ -209,9 +210,9 @@ h3 {
 }
 
 .button-primary {
-  color: #fffaf1;
+  color: #eff8fb;
   background: var(--wine);
-  box-shadow: 0 12px 30px rgba(124, 31, 47, 0.25);
+  box-shadow: 0 12px 30px rgba(30, 79, 122, 0.3);
 }
 
 .button-primary:hover,
@@ -220,13 +221,13 @@ h3 {
 }
 
 .button-secondary {
-  color: var(--linen);
+  color: #eff8fb;
   background: var(--moss);
 }
 
 .button-secondary:hover,
 .button-secondary:focus-visible {
-  background: #314f40;
+  background: #19584c;
 }
 
 .button-light {
@@ -236,19 +237,19 @@ h3 {
 
 .button-light:hover,
 .button-light:focus-visible {
-  background: #f3dfc5;
+  background: #173445;
 }
 
 .button-ghost {
   color: var(--ink);
   border-color: var(--line);
-  background: rgba(255, 250, 241, 0.52);
+  background: rgba(16, 37, 50, 0.72);
 }
 
 .button-ghost:hover,
 .button-ghost:focus-visible {
-  border-color: rgba(124, 31, 47, 0.32);
-  color: var(--wine);
+  border-color: rgba(77, 176, 142, 0.4);
+  color: #edf8fb;
 }
 
 .button[disabled] {
@@ -396,7 +397,7 @@ h3 {
 
 .feature-card h3 {
   margin-top: 24px;
-  color: var(--wine);
+  color: #d5eef1;
   font-size: clamp(1.35rem, 2vw, 1.9rem);
   line-height: 1;
 }
@@ -419,7 +420,7 @@ h3 {
 .page-hero {
   color: var(--linen);
   background:
-    linear-gradient(90deg, rgba(33, 23, 20, 0.9), rgba(33, 23, 20, 0.68)),
+    linear-gradient(90deg, rgba(4, 12, 19, 0.92), rgba(8, 27, 36, 0.76)),
     url("bar-interior.jpg");
   background-position: center 56%;
   background-size: cover;
@@ -431,6 +432,7 @@ h3 {
 }
 
 .page-hero h1 {
+  color: #edf8fb;
   font-size: clamp(4rem, 10vw, 8rem);
 }
 
@@ -473,12 +475,13 @@ h3 {
 
 .menu-card header {
   padding: 20px 20px 16px;
-  color: var(--linen);
-  background: linear-gradient(135deg, var(--wine), #3b2922 68%, var(--moss));
+  color: #edf8fb;
+  background: linear-gradient(135deg, #173d63, #102532 68%, #1f6f5f);
 }
 
 .menu-card h3 {
   margin-top: 7px;
+  color: #edf8fb;
   font-size: 1.28rem;
   line-height: 1.05;
 }
@@ -514,7 +517,7 @@ h3 {
 }
 
 .price {
-  color: var(--wine);
+  color: var(--clay);
   font-weight: 800;
   white-space: nowrap;
 }
@@ -560,9 +563,9 @@ input,
 select,
 textarea {
   width: 100%;
-  border: 1px solid rgba(63, 43, 33, 0.2);
+  border: 1px solid rgba(172, 203, 212, 0.18);
   border-radius: var(--radius);
-  background: #fffdf8;
+  background: #0d1d28;
   color: var(--ink);
   font: inherit;
   padding: 12px 13px;
@@ -576,8 +579,8 @@ textarea {
 input:focus,
 select:focus,
 textarea:focus {
-  border-color: rgba(124, 31, 47, 0.58);
-  box-shadow: 0 0 0 4px rgba(124, 31, 47, 0.12);
+  border-color: rgba(77, 176, 142, 0.66);
+  box-shadow: 0 0 0 4px rgba(77, 176, 142, 0.14);
 }
 
 .honeypot {
@@ -597,17 +600,17 @@ textarea:focus {
 }
 
 .form-message.success {
-  color: var(--moss);
+  color: #79d1b2;
 }
 
 .form-message.error {
-  color: var(--wine);
+  color: #9ec7ff;
 }
 
 .booking-side {
   display: grid;
   gap: 22px;
-  background: #f8eedf;
+  background: #0c1b24;
 }
 
 .side-section {
@@ -634,11 +637,11 @@ textarea:focus {
   display: inline-flex;
   align-items: center;
   min-height: 34px;
-  border: 1px solid rgba(65, 101, 83, 0.2);
+  border: 1px solid rgba(77, 176, 142, 0.22);
   border-radius: 999px;
   padding: 7px 11px;
-  color: var(--moss);
-  background: rgba(65, 101, 83, 0.08);
+  color: #8fd7bd;
+  background: rgba(77, 176, 142, 0.08);
   font-size: 0.88rem;
   font-weight: 800;
 }
@@ -698,10 +701,10 @@ textarea:focus {
 
 .mini-button {
   min-height: 34px;
-  border: 1px solid rgba(124, 31, 47, 0.2);
+  border: 1px solid rgba(77, 176, 142, 0.22);
   border-radius: 999px;
-  background: rgba(124, 31, 47, 0.06);
-  color: var(--wine);
+  background: rgba(77, 176, 142, 0.08);
+  color: #c8f0e1;
   padding: 7px 11px;
   font: inherit;
   font-size: 0.86rem;
@@ -711,7 +714,7 @@ textarea:focus {
 
 .mini-button:hover,
 .mini-button:focus-visible {
-  background: rgba(124, 31, 47, 0.12);
+  background: rgba(77, 176, 142, 0.14);
 }
 
 .visit-info {
@@ -743,8 +746,8 @@ textarea:focus {
 
 .site-footer {
   border-top: 1px solid var(--line);
-  background: #1e1714;
-  color: rgba(255, 250, 241, 0.82);
+  background: #040c13;
+  color: rgba(232, 241, 244, 0.82);
 }
 
 .footer-row {
